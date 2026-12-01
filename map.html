@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Xarita — PARKIFY</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+  <script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <header class="topbar"><div class="container nav">
+    <a class="brand" href="index.html"><span class="brand-mark">P</span><span class="brand-word">PARK<span>IFY</span></span></a>
+    <nav class="navlinks" id="primary-navigation"><a href="index.html">Bosh sahifa</a><a href="parking.html">Parkinglar</a><a href="map.html" class="active" aria-current="page">Xarita</a><a href="admin.html">Admin</a></nav>
+    <button class="mobile-nav-toggle" type="button" aria-label="Navigatsiyani ochish" aria-expanded="false" aria-controls="primary-navigation">☰</button>
+    <div class="nav-actions"><a class="btn" data-auth-link href="login.html">Kirish</a><a class="btn primary" href="register.html">Akkaunt yaratish</a></div>
+  </div></header>
+  <main class="container page map-page">
+    <div class="page-title"><div class="kicker">PARKIFY MAP</div><h1>Toshkent parkinglari xaritasi</h1><p>Saytimizdagi parkinglar xaritada alohida belgilar bilan ko‘rsatilgan. Belgini tanlab manzil va yo‘nalishni oching.</p></div>
+    <div class="map-layout">
+      <section class="map-panel"><div id="parkifyMap" role="application" aria-label="Toshkent parkinglari xaritasi"></div><div class="map-legend"><span><i></i> PARKIFY parkinglari</span><span id="mapCount">Parkinglar yuklanmoqda…</span></div></section>
+      <aside class="map-sidebar"><h2>Parkinglar ro‘yxati</h2><div id="mapParkingList" class="map-parking-list"></div></aside>
+    </div>
+  </main>
+  <footer><div class="container footer-inner"><span>© 2026 PARKIFY</span><a href="parking.html">Parkinglar sahifasi</a></div></footer>
+</body>
+</html>
